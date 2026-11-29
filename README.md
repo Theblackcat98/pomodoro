@@ -53,6 +53,8 @@ Quitting while a session runs asks for confirmation first:
 
 ## Getting started
 
+Requires Go 1.26.7 or newer (see `go.mod`).
+
 ```bash
 go build -o pomodoro ./cmd
 ./pomodoro
@@ -110,4 +112,5 @@ support them), desktop notifications via the OS daemon, and silent.
 - `src/models/` — data models and messages
 - `src/services/` — timer engine and persistence
 - `specs/` — feature specifications and plans
+- `.specify/` — spec templates and scripts used to generate `specs/`
 - `docs/` — research notes and the design vision (`docs/layout.md`)
