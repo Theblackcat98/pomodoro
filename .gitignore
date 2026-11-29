@@ -53,3 +53,8 @@ Thumbs.db
 # Editor
 .history/
 .atom/
+
+# Local agent tooling
+.qwen/
+.zcode/
+QWEN.md
