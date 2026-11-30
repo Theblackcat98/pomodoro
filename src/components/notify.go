@@ -7,7 +7,7 @@ import (
 
 	clog "charm.land/log/v2"
 	"github.com/gen2brain/beeep"
-	"pomodoro/src/models"
+	"github.com/Theblackcat98/pomodoro/src/models"
 )
 
 // hookLogger receives hook/notification failures; nil disables logging.

@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"time"
 
-	"pomodoro/src/models"
+	"github.com/Theblackcat98/pomodoro/src/models"
 )
 
 // FormatSessionType returns a formatted string for the session type

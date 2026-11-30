@@ -7,7 +7,7 @@ import (
 
 	"charm.land/bubbles/v2/stopwatch"
 	"charm.land/lipgloss/v2"
-	"pomodoro/src/utils"
+	"github.com/Theblackcat98/pomodoro/src/utils"
 )
 
 // stopwatchTickInterval drives the Bubbles stopwatch engine. Bubbles'

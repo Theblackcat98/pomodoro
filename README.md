@@ -53,15 +53,24 @@ Quitting while a session runs asks for confirmation first:
 
 ## Getting started
 
+Install with Go:
+
 ```bash
-go build -o pomodoro ./cmd
+go install github.com/Theblackcat98/pomodoro/cmd/pomodoro@latest
+```
+
+Prebuilt Linux, macOS and Windows binaries are attached to each tagged release.
+Or build from a checkout:
+
+```bash
+go build -o pomodoro ./cmd/pomodoro
 ./pomodoro
 ```
 
 Or run it directly:
 
 ```bash
-go run ./cmd
+go run ./cmd/pomodoro
 ```
 
 State (tasks, settings, session history) is stored as JSON in
@@ -104,7 +113,7 @@ support them), desktop notifications via the OS daemon, and silent.
 
 ## Repository layout
 
-- `cmd/` — program entry point
+- `cmd/pomodoro/` — program entry point
 - `src/views/` — views, styles, and the root model
 - `src/components/` — reusable Bubble Tea components (list, inputs, ring, …)
 - `src/models/` — data models and messages

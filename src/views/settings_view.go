@@ -6,8 +6,8 @@ import (
 
 	tea "charm.land/bubbletea/v2"
 	"charm.land/lipgloss/v2"
-	"pomodoro/src/models"
-	"pomodoro/src/utils"
+	"github.com/Theblackcat98/pomodoro/src/models"
+	"github.com/Theblackcat98/pomodoro/src/utils"
 )
 
 // Settings rows, in display order.

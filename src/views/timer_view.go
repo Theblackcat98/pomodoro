@@ -7,8 +7,8 @@ import (
 	"strings"
 
 	"charm.land/lipgloss/v2"
-	"pomodoro/src/models"
-	"pomodoro/src/utils"
+	"github.com/Theblackcat98/pomodoro/src/models"
+	"github.com/Theblackcat98/pomodoro/src/utils"
 )
 
 // styledDigits renders "MM:SS" letter-spaced; digits that changed in the last

@@ -5,7 +5,7 @@ import (
 	"os"
 
 	"charm.land/lipgloss/v2"
-	"pomodoro/src/models"
+	"github.com/Theblackcat98/pomodoro/src/models"
 )
 
 // Theme names stored in Settings.Theme. "default" is the legacy persisted

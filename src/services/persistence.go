@@ -1,7 +1,7 @@
 package services
 
 import (
-	"pomodoro/src/models"
+	"github.com/Theblackcat98/pomodoro/src/models"
 	"time"
 )
 

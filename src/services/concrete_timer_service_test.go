@@ -4,7 +4,7 @@ import (
 	"testing"
 	"time"
 
-	"pomodoro/src/models"
+	"github.com/Theblackcat98/pomodoro/src/models"
 )
 
 // recordingObserver captures every service event for assertions.

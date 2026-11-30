@@ -4,7 +4,7 @@ import (
 	"os/exec"
 	"runtime"
 
-	"pomodoro/src/models"
+	"github.com/Theblackcat98/pomodoro/src/models"
 )
 
 // Notifier plays audible alerts when sessions complete. Visual notification

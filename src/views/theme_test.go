@@ -3,8 +3,8 @@ package views
 import (
 	"testing"
 
-	"pomodoro/src/models"
-	"pomodoro/src/services"
+	"github.com/Theblackcat98/pomodoro/src/models"
+	"github.com/Theblackcat98/pomodoro/src/services"
 )
 
 // recordingStore captures SaveSettings calls; unneeded interface methods are

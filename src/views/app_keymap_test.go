@@ -4,8 +4,8 @@ import (
 	"testing"
 
 	tea "charm.land/bubbletea/v2"
-	"pomodoro/src/models"
-	"pomodoro/src/services"
+	"github.com/Theblackcat98/pomodoro/src/models"
+	"github.com/Theblackcat98/pomodoro/src/services"
 )
 
 // keyPress builds a v2 key press message the way the runtime does.

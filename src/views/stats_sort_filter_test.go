@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"pomodoro/src/models"
+	"github.com/Theblackcat98/pomodoro/src/models"
 )
 
 // statsModel builds a bare model parked on the Stats tab with the given

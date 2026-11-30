@@ -7,10 +7,10 @@ import (
 
 	tea "charm.land/bubbletea/v2"
 	clog "charm.land/log/v2"
-	"pomodoro/src/components"
-	"pomodoro/src/services"
-	"pomodoro/src/utils"
-	"pomodoro/src/views"
+	"github.com/Theblackcat98/pomodoro/src/components"
+	"github.com/Theblackcat98/pomodoro/src/services"
+	"github.com/Theblackcat98/pomodoro/src/utils"
+	"github.com/Theblackcat98/pomodoro/src/views"
 )
 
 func main() {

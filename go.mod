@@ -1,4 +1,4 @@
-module pomodoro
+module github.com/Theblackcat98/pomodoro
 
 go 1.26.7
 

@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"pomodoro/src/models"
+	"github.com/Theblackcat98/pomodoro/src/models"
 )
 
 func tempPath(t *testing.T) string {

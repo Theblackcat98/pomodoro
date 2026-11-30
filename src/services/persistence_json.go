@@ -10,7 +10,7 @@ import (
 	"sync"
 	"time"
 
-	"pomodoro/src/models"
+	"github.com/Theblackcat98/pomodoro/src/models"
 )
 
 // maxStoredSessions caps the session history so the state file stays small.
