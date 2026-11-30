@@ -5,7 +5,7 @@ import (
 	"time"
 
 	tea "charm.land/bubbletea/v2"
-	"pomodoro/src/models"
+	"github.com/Theblackcat98/pomodoro/src/models"
 )
 
 // pump drains the cmds a list update returns, feeding every resulting msg

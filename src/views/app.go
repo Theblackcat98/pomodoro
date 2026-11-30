@@ -19,10 +19,10 @@ import (
 	"charm.land/bubbles/v2/textinput"
 	"charm.land/bubbles/v2/viewport"
 	tea "charm.land/bubbletea/v2"
-	"pomodoro/src/components"
-	"pomodoro/src/models"
-	"pomodoro/src/services"
-	"pomodoro/src/utils"
+	"github.com/Theblackcat98/pomodoro/src/components"
+	"github.com/Theblackcat98/pomodoro/src/models"
+	"github.com/Theblackcat98/pomodoro/src/services"
+	"github.com/Theblackcat98/pomodoro/src/utils"
 )
 
 // Tab identifies a main view.

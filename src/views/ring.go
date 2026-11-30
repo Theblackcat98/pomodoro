@@ -5,7 +5,7 @@ import (
 	"strings"
 
 	"charm.land/lipgloss/v2"
-	"pomodoro/src/utils"
+	"github.com/Theblackcat98/pomodoro/src/utils"
 )
 
 // defaultRingRadius is the ring's radius in (aspect-corrected) grid units;

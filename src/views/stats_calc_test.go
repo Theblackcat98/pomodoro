@@ -4,7 +4,7 @@ import (
 	"testing"
 	"time"
 
-	"pomodoro/src/models"
+	"github.com/Theblackcat98/pomodoro/src/models"
 )
 
 // focusAt builds a completed focus session at the given time.

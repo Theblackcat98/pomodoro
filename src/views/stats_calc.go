@@ -4,7 +4,7 @@ import (
 	"sort"
 	"time"
 
-	"pomodoro/src/models"
+	"github.com/Theblackcat98/pomodoro/src/models"
 )
 
 // Pure statistics over the session history. Everything here is a function of

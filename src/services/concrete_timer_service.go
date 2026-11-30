@@ -5,7 +5,7 @@ import (
 	"sync"
 	"time"
 
-	"pomodoro/src/models"
+	"github.com/Theblackcat98/pomodoro/src/models"
 )
 
 // TimerObserver receives lifecycle events from the timer service.
